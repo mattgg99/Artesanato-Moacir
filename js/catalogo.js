@@ -189,5 +189,6 @@ protegerPagina(["cliente", "vendedor"], async (user, tipo) => {
 
   const snap = await getDocs(collection(db, "produtos"));
   produtos = snap.docs.map((d) => d.data());
+  console.log("Produtos carregados:", produtos);
   desenhar();
 });
