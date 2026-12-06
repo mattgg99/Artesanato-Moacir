@@ -21,7 +21,7 @@ const campos = {
   preco: document.getElementById("preco"),
   imagem: document.getElementById("imagem"),
   whatsapp: document.getElementById("whatsapp"),
-  pix: document.getElementById("pix")
+  pix: document.getElementById("pix"),
   nomePix: document.getElementeByid("nome-pix")
 };
 
