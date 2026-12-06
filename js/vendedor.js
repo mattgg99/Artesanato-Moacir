@@ -22,7 +22,7 @@ const campos = {
   imagem: document.getElementById("imagem"),
   whatsapp: document.getElementById("whatsapp"),
   pix: document.getElementById("pix"),
-  nomePix: document.getElementById("nomePix")
+  nomepix: document.getElementById("nomepix")
 };
 
 // Guarda o id do produto que está sendo editado (null = cadastrando um novo)
@@ -73,7 +73,7 @@ function entrarModoEdicao(id, p) {
   campos.imagem.value = p.imagem || "";
   campos.whatsapp.value = p.whatsapp || "";
   campos.pix.value = p.pix || "";
-  campos.nomePix.value = p.nomePix || "";
+  campos.nomepix.value = p.nomepix || "";
   atualizarPrevia();
 
   titulo.textContent = "Editar produto";
@@ -153,7 +153,7 @@ form.addEventListener("submit", async (e) => {
     imagem: campos.imagem.value.trim(),
     whatsapp: campos.whatsapp.value.trim(),
     pix: campos.pix.value.trim(),
-    nomePix: campos.nomePix.value.trim()
+    nomepix: campos.nomepix.value.trim()
   };
 
   try {
@@ -167,7 +167,7 @@ form.addEventListener("submit", async (e) => {
     localStorage.setItem(CONTATO_KEY, JSON.stringify({
       whatsapp: dados.whatsapp,
       pix: dados.pix,
-      nomePix: dados.nomePix
+      nomepix: dados.nomepix
     }));
 
     sairModoEdicao();
