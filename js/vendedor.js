@@ -153,7 +153,7 @@ form.addEventListener("submit", async (e) => {
     imagem: campos.imagem.value.trim(),
     whatsapp: campos.whatsapp.value.trim(),
     pix: campos.pix.value.trim(),
-    nomepix: campos.nomepix.value.trim()
+    nomepix: campos.nomepix.value.trim(),
   };
 
   try {
