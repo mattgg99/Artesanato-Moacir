@@ -22,7 +22,7 @@ const campos = {
   imagem: document.getElementById("imagem"),
   whatsapp: document.getElementById("whatsapp"),
   pix: document.getElementById("pix"),
-  nomePix: document.getElementeByid("nomePix")
+  nomePix: document.getElementeById("nomePix")
 };
 
 // Guarda o id do produto que está sendo editado (null = cadastrando um novo)
