@@ -3,7 +3,6 @@ import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/fireba
 import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
-// Cole aqui o objeto firebaseConfig copiado no console
 const firebaseConfig = {
   apiKey: "AIzaSyA5OfRWlsUCjPYhcjNf1lZ92Bnl3WG_wrM",
   authDomain: "artesanato-escola.firebaseapp.com",
