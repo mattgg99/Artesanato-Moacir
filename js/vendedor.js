@@ -166,7 +166,7 @@ form.addEventListener("submit", async (e) => {
 
     localStorage.setItem(CONTATO_KEY, JSON.stringify({
       whatsapp: dados.whatsapp,
-      pix: dados.pix
+      pix: dados.pix,
       nomePix: dados.nomePix
     }));
 
