@@ -130,12 +130,16 @@ function abrirCompra(p) {
   modalTitulo.textContent = "Comprar: " + p.nome;
   modalPreco.textContent = "Valor: " + formatarPreco(p.preco);
   modalPix.textContent = p.pix;
-  if (p.nomePix) {
-    modalNomePix.textContent = p.nomePix;
+  
+  const nomeFavorecido = p.nomePix || p.nomepix;
+
+  if (nomeFavorecido) {
+    modalNomePix.textContent = nomeFavorecido;
     containerNomePix.style.display = "block";
   } else {
     containerNomePix.style.display = "none";
   }
+  
   btnCopiarPix.textContent = "Copiar chave Pix";
   formPedido.reset();
   modal.hidden = false;
