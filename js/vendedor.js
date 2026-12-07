@@ -61,7 +61,7 @@ function preencherContatoSalvo() {
   const salvo = JSON.parse(localStorage.getItem(CONTATO_KEY) || "{}");
   campos.whatsapp.value = salvo.whatsapp || "";
   campos.pix.value = salvo.pix || "";
-  campos.nomepix.volue = salvo.nomepix || "";
+  campos.nomepix.value = salvo.nomepix || "";
 }
 
 function entrarModoEdicao(id, p) {
