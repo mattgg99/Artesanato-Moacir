@@ -6,9 +6,17 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 import { doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
+// Elementos de Login (caixa de cima)
 const form = document.getElementById("form-login");
-const btnCadastrar = document.getElementById("btn-cadastrar");
+const email = document.getElementById("email");
+const senha = document.getElementById("senha");
 const erro = document.getElementById("erro");
+
+// Elementos de Cadastro (caixa de baixo)
+const cadastroEmail = document.getElementById("cadastro-email");
+const cadastroSenha = document.getElementById("cadastro-senha");
+const btnCadastrar = document.getElementById("btn-cadastrar");
+const erroCadastro = document.getElementById("erro-cadastro");
 
 // Login
 form.addEventListener("submit", async (e) => {
@@ -26,15 +34,15 @@ form.addEventListener("submit", async (e) => {
 
 // Cadastro (sempre cria cliente)
 btnCadastrar.addEventListener("click", async () => {
-  erro.textContent = "";
+  erroCadastro.textContent = "";
   try {
-    const cred = await createUserWithEmailAndPassword(auth, email.value, senha.value);
+    const cred = await createUserWithEmailAndPassword(auth, cadastroEmail.value, cadastroSenha.value);
     await setDoc(doc(db, "usuarios", cred.user.uid), {
-      email: email.value,
+      email: cadastroEmail.value,
       tipo: "cliente"
     });
     location.href = "cliente.html";
   } catch (err) {
-    erro.textContent = "Não foi possível criar a conta: " + err.message;
+    erroCadastro.textContent = "Não foi possível criar a conta: " + err.message;
   }
 });
